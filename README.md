@@ -38,6 +38,8 @@ This repository hosts releases of projects developed under OpenForge.
 
 More applications will be added as development progresses.
 
+All source ccodes in my OpenForge Github repo.
+
 ---
 
 ## OpenFetch Integration
