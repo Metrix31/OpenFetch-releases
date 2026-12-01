@@ -32,6 +32,8 @@ This repository hosts releases of projects developed under OpenForge.
 | ----------- | ---------------------------- | --------- |
 | VaultForge  | Open-source password manager | ✅ Available |
 | OpenEdit    | Open-source terminal text editot | ✅ Available |
+| PackForge   | Open-source ZIP, TAR program  | ✅ Available |
+| VrynexStudio | Open-source IDE              | ⚠️ Early Access |
 | AstraxOS    | Open-source operating system | 🚧 Planned   |
 
 More applications will be added as development progresses.
